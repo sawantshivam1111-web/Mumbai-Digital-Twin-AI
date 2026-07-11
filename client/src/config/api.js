@@ -1,0 +1,1 @@
+export const GEOAPIFY_API_KEY = "aaba007c6b754b7ba792e50b7d517081";
